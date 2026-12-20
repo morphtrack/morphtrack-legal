@@ -11,6 +11,10 @@ These are previous published versions, kept so you can review the information an
 
 Здесь сохранены прежние опубликованные редакции, чтобы можно было ознакомиться с действовавшей информацией и условиями. Описание сервиса в них могло устареть. Актуальные документы доступны внизу страницы.
 
+## Before the update of 20 December 2026 / До обновления 20 декабря 2026
+
+- Privacy Policy: [English](https://www.morphtrack.app/archive/before-2026-12-20-purchase-incidents/privacy-policy) · [Русский](https://www.morphtrack.app/archive/before-2026-12-20-purchase-incidents/ru/privacy-policy).
+
 ## Before the update of 5 November 2026 / До обновления 5 ноября 2026
 
 - Privacy Policy: [English](https://www.morphtrack.app/archive/before-2026-11-05/privacy-policy) · [Русский](https://www.morphtrack.app/archive/before-2026-11-05/ru/privacy-policy).
