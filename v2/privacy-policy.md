@@ -5,7 +5,9 @@ lang: en
 
 # Privacy Policy
 
-_Updated: 12 November 2026_
+_Updated: 20 December 2026_
+
+This update clarifies retention of unresolved purchase-verification cases until a confirmed result or explicit support review. [Previous revision](https://www.morphtrack.app/archive/before-2026-12-20-purchase-incidents/privacy-policy).
 
 Mobile consent disclosure identifier: **2026-11-04**.
 
@@ -101,6 +103,7 @@ Processing may occur outside your country, including in Serbia through operation
 - **Analysis allowance records:** a minimal account-linked usage record remains when you delete a successful analysis, so deleting results does not reset the monthly limit. It contains identifiers and usage timing, not the photos or analysis text, and is removed with the account.
 - **Journal and profile:** while you keep the content/account, subject to deletion. AI results may outlive individual source photos.
 - **Deleted trackers and factors:** hidden immediately; scheduled cleanup becomes eligible after 30 days and runs periodically. This is not a guarantee of complete erasure by day 30. An explicit legal deletion request follows the applicable deadline.
+- **Purchase-verification cases:** separate from logs, we retain an account-linked pseudonym, an opaque operation identifier, a fixed reason, limited store response codes, request identifier, timing and attempt count. These diagnostic records do not contain raw receipts, transaction numbers, email addresses, photos or journal text. Unresolved cases remain until a confirmed verification result or explicit support review. Successful verification, rejection and manual closure are distinct; manual closure does not grant a subscription. Closed records are removed by hourly cleanup after 30 days; linked cases are removed immediately when the account is deleted. The backup rules above still apply.
 - **Application logs:** our central log service is configured for 30 days. Provider security records and narrowly justified legal/security holds may have different periods.
 - **Transactional emails:** Resend publishes default 30-day email/log retention, with separate backup/legal exceptions; see its [security information](https://resend.com/security).
 - **Support and legal records:** while needed to resolve the request and for applicable legal obligations or claims. We limit retained records to that purpose, rather than keeping the whole journal.
